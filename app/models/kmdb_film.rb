@@ -1,0 +1,2 @@
+class KmdbFilm < ApplicationRecord
+end

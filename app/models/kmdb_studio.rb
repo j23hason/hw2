@@ -1,0 +1,2 @@
+class KmdbStudio < ApplicationRecord
+end

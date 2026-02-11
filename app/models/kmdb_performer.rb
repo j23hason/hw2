@@ -1,0 +1,2 @@
+class KmdbPerformer < ApplicationRecord
+end

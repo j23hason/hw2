@@ -1,0 +1,2 @@
+class KmdbCasting < ApplicationRecord
+end

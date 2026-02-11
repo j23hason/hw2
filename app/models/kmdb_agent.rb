@@ -1,0 +1,2 @@
+class KmdbAgent < ApplicationRecord
+end

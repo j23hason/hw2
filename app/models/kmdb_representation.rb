@@ -1,0 +1,2 @@
+class KmdbRepresentation < ApplicationRecord
+end
